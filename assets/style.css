@@ -450,6 +450,14 @@ nav .logo .logo-short {
   text-wrap: balance;
 }
 
+.article-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .article h2 {
   font-size: clamp(1.45rem, 1.2rem + 1.2vw, 1.8rem);
   line-height: 1.3;

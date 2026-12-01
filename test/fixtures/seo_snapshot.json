@@ -700,6 +700,17 @@
       "dateModified": "2026-11-10"
     }
   },
+  "blog/tegatana-co-zostaje-bez-miecza.html": {
+    "title": "Tegatana (手刀) — co zostaje, kiedy odkładamy miecz? | Blog",
+    "description": "Czym jest tegatana w aikido i co łączy ją z mieczem oraz tessenem? Wykład Sensei, źródła i nagranie O-Senseia z komentarzem.",
+    "keywords": "tegatana, 手刀, tessen, aikido, miecz, shihonage, Morihei Ueshiba, budo",
+    "schema": {
+      "headline": "Tegatana (手刀) — co zostaje, kiedy odkładamy miecz?",
+      "inLanguage": "pl-PL",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01"
+    }
+  },
   "blog/genkikai-cialo-ktore-wraca-na-miejsce.html": {
     "title": "Genkikai — ciało, które wraca na miejsce | Blog",
     "description": "Genkikai w systemie Masatomiego Ikedy: trzecia praktyka Sanshinkai, która daje ciału metodę powrotu po intensywnym treningu aikido i Hojo.",
@@ -1303,6 +1314,17 @@
       "inLanguage": "en-US",
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10"
+    }
+  },
+  "en/blog/tegatana-what-remains-without-the-sword.html": {
+    "title": "Tegatana (手刀) — what remains when we put down the sword? | Blog",
+    "description": "What is tegatana in Aikido, and how does it relate to the sword and the tessen? A lesson from Sensei with sources and footage of O-Sensei.",
+    "keywords": "tegatana, 手刀, tessen, aikido, sword hand, shihonage, Morihei Ueshiba, budo",
+    "schema": {
+      "headline": "Tegatana (手刀) — what remains when we put down the sword?",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01"
     }
   },
   "en/blog/genkikai-the-body-that-returns-to-order.html": {

@@ -1,0 +1,99 @@
+<% page_title "Events | 2027" %>
+<%= event_schema(
+  name: "BAA Seminars 2027 - Bulgarian Aikido Association",
+  start_date: "2027-02-27",
+  end_date: "2027-11-27",
+  location: {
+    name: "Bulgarian Aikido Association",
+    street: "Various locations",
+    city: "Bulgaria and International",
+    country: "BG"
+  },
+  description: "Bulgarian Aikido Association (BAA) seminar and camp program for 2027 under the leadership of Germanov Shihan. Aikido seminars, camps and training in Europe and the USA.",
+  image: "#{site_url}#{asset_path('images/toyoda.svg')}",
+  lang: "en"
+) %>
+<div class="content">
+  <div class="article">
+    <h1>Events</h1>
+    <h2>Germanov Shihan and BAA Seminar Program for 2027</h2>
+
+    <p>
+      Bulgarian Aikido Association (BAA) seminar and camp program for 2027
+      under the leadership of Germanov Shihan. Dates are kept up to date —
+      if anything changes, it changes here.
+    </p>
+
+    <p>
+      In 2027 Germanov Shihan marks 40 years in Aikido. The celebration runs in
+      two parts: the first during the BAA Summer Camp on Ammouliani (June), the
+      second during the November seminar led by Makoto Ito Shihan.
+    </p>
+
+    <nav class="events-index" aria-label="On this page">
+      <ul class="inline">
+        <li><a href="#upcoming">Upcoming events</a></li>
+        <li><a href="#archive">Archive</a></li>
+      </ul>
+    </nav>
+
+    <section class="events-section" aria-labelledby="upcoming">
+      <h2 id="upcoming" tabindex="-1">Upcoming events</h2>
+      <% upcoming = events_2027_upcoming %>
+      <% if upcoming.empty? %>
+        <p class="events-empty">There are currently no announced upcoming events. Browse the archive below or check back later — new dates will appear here.</p>
+      <% else %>
+        <table class="events-table">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Event</th>
+              <th scope="col">Location</th>
+              <th scope="col">Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% upcoming.each do |entry| %>
+              <tr>
+                <td data-label="Date"><%= entry[:date] %></td>
+                <td data-label="Event"><%= entry[:event] %></td>
+                <td data-label="Location"><%= entry[:location] %></td>
+                <td data-label="Instructor"><%= entry[:instructor] %></td>
+              </tr>
+            <% end %>
+          </tbody>
+        </table>
+      <% end %>
+    </section>
+
+    <section class="events-section" aria-labelledby="archive">
+      <h2 id="archive" tabindex="-1">Archive</h2>
+      <% archive = events_2027_archive %>
+      <% if archive.empty? %>
+        <p class="events-empty">The 2027 archive opens once the season is over. Past years live in the <a href="/en/events/2026.html">2026 program</a>.</p>
+      <% else %>
+        <table class="events-table">
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Event</th>
+              <th scope="col">Location</th>
+              <th scope="col">Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% archive.each do |entry| %>
+              <tr>
+                <td data-label="Date"><%= entry[:date] %></td>
+                <td data-label="Event"><%= entry[:event] %></td>
+                <td data-label="Location"><%= entry[:location] %></td>
+                <td data-label="Instructor"><%= entry[:instructor] %></td>
+              </tr>
+            <% end %>
+          </tbody>
+        </table>
+      <% end %>
+    </section>
+
+  </div>
+</div>

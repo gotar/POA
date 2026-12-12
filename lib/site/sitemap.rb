@@ -78,6 +78,8 @@ module Site
       "/en/glossary.html"                => ["0.5", "monthly", "2026-01-30"],
       "/wydarzenia/2026.html"            => ["0.8", "weekly", "2026-09-10"],
       "/en/events/2026.html"             => ["0.8", "weekly", "2026-09-10"],
+      "/wydarzenia/2027.html"            => ["0.9", "weekly", "2026-12-12"],
+      "/en/events/2027.html"             => ["0.9", "weekly", "2026-12-12"],
       "/faq.html"                        => ["0.8", "monthly", "2026-01-30"],
       "/en/faq.html"                     => ["0.8", "monthly", "2026-01-30"]
     }.freeze

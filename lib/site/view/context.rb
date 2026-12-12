@@ -308,6 +308,36 @@ module Site
         list.select { |entry| entry[:past] }
       end
 
+      # BAA seminar program 2027 — same contract as EVENTS_2026: explicit
+      # static data, chronological order, past/nearest flags maintained by
+      # hand, no clock anywhere in the build. Every entry is still ahead of
+      # the season start, so the archive list is empty until an entry is
+      # flipped to past: true.
+      EVENTS_2027 = [
+        { date: "27-28.02", event: "BAA Kangeiko", location: "Bulgaria", instructor: "Shihankai, BAA", past: false, nearest: true },
+        { date: "20.03", event: "BAA Seminar in Pleven", location: "Pleven, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "08.05", event: "BAA Seminar in Pazardzhik", location: "Pazardzhik, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "15.05", event: "BAA Seminar in Kostinbrod", location: "Kostinbrod, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "06-11.06", event: "BAA Summer Camp", location: "Ammouliani, Greece", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "19-25.07", event: "BAA Kenshusey / Sesshin Program", location: "Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "24-26.09", event: "BAA International Seminar", location: "Zenshinkan Dojo, Millbury, MA, USA", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "22-23.10", event: "BAA Seminar in Varna", location: "Varna, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "04-07.11", event: "BAA Seminar", location: "—", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: false, nearest: false },
+        { date: "27.11", event: "BAA Seminar in Elin Pelin", location: "Elin Pelin, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false }
+      ].freeze
+
+      def events_2027(list = EVENTS_2027)
+        list
+      end
+
+      def events_2027_upcoming(list = EVENTS_2027)
+        list.reject { |entry| entry[:past] }
+      end
+
+      def events_2027_archive(list = EVENTS_2027)
+        list.select { |entry| entry[:past] }
+      end
+
       # Textual status for one program entry — never color-only.
       def event_status_label(entry, language = current_lang)
         if entry[:past]
@@ -789,6 +819,7 @@ module Site
         "biografie/ostrowski.html" => "en/biographies/ostrowski.html",
         "biografie/szrajer.html" => "en/biographies/szrajer.html",
         "wydarzenia/2026.html" => "en/events/2026.html",
+        "wydarzenia/2027.html" => "en/events/2027.html",
         "faq.html" => "en/faq.html",
         "gdynia.html" => "en/gdynia.html",
         "aikido-dla-doroslych-gdynia.html" => "en/aikido-for-adults-gdynia.html",
@@ -880,6 +911,7 @@ module Site
         "en/biographies/ostrowski.html" => "biografie/ostrowski.html",
         "en/biographies/szrajer.html" => "biografie/szrajer.html",
         "en/events/2026.html" => "wydarzenia/2026.html",
+        "en/events/2027.html" => "wydarzenia/2027.html",
         "en/faq.html" => "faq.html",
         "en/gdynia.html" => "gdynia.html",
         "en/aikido-for-adults-gdynia.html" => "aikido-dla-doroslych-gdynia.html",

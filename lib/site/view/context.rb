@@ -322,7 +322,7 @@ module Site
         { date: "19-25.07", event: "BAA Kenshusey / Sesshin Program", location: "Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "24-26.09", event: "BAA International Seminar", location: "Zenshinkan Dojo, Millbury, MA, USA", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "22-23.10", event: "BAA Seminar in Varna", location: "Varna, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
-        { date: "04-07.11", event: "BAA Seminar", location: "—", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: false, nearest: false },
+        { date: "04-07.11", event: "BAA Seminar", location: "Sofia, Bulgaria", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: false, nearest: false },
         { date: "27.11", event: "BAA Seminar in Elin Pelin", location: "Elin Pelin, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false }
       ].freeze
 

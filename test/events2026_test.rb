@@ -71,19 +71,21 @@ class Events2026Test < Minitest::Test
 
       expected_upcoming = data.reject { |e| e[:past] }.map { |e| e[:event] }
       expected_archive = data.select { |e| e[:past] }.map { |e| e[:event] }
-      assert_equal ["BAA and Aikikai Aikido Academy Seminar",
-                    "BAA / Tendokan International Seminar",
-                    "BAA / Tendokan International Seminar",
-                    "BAA Seminar in Elin Pelin"], expected_upcoming
-      assert_equal 8, expected_archive.size
+      # Closed season: nothing upcoming, everything in the archive.
+      assert_empty expected_upcoming,
+        "#{path}: closed season must have no upcoming events"
+      assert_equal 12, expected_archive.size
 
-      positions = expected_upcoming.map { |name| upcoming_html.index(name) }
-      assert positions.all?, "#{path}: every upcoming event must sit in the upcoming section"
-      assert_equal positions.sort, positions, "#{path}: upcoming keeps chronological data order"
+      assert_includes upcoming_html, exp[:empty_probe],
+        "#{path}: empty upcoming section must render the honest empty-state"
       expected_archive.each do |name|
         assert_includes archive_html, name, "#{path}: #{name} must sit in the archive"
         refute_includes upcoming_html, name, "#{path}: past #{name} must not leak into upcoming"
       end
+      archive_positions = expected_archive.map { |name| archive_html.index(name) }
+      assert archive_positions.all?, "#{path}: every archive event must sit in the archive section"
+      assert_equal archive_positions.sort, archive_positions,
+        "#{path}: archive keeps chronological data order"
     end
   end
 
@@ -105,11 +107,15 @@ class Events2026Test < Minitest::Test
     PAGES.each do |(key, path, _lang), exp|
       html = render_view(key, path)
 
-      assert_equal 2, html.scan(/<table class="events-table">/).size,
-        "#{path}: upcoming and archive each render a full table"
+      # Closed season: the upcoming section renders the empty-state
+      # paragraph, so only the archive renders a full table.
+      assert_includes html, exp[:empty_probe],
+        "#{path}: empty upcoming section must render the honest empty-state"
+      assert_equal 1, html.scan(/<table class="events-table">/).size,
+        "#{path}: only the archive renders a table once the season is closed"
       exp[:headers].each do |header|
-        assert_equal 2, html.scan(%(<th scope="col">#{header}</th>)).size,
-          "#{path}: both tables keep the labeled #{header} column"
+        assert_equal 1, html.scan(%(<th scope="col">#{header}</th>)).size,
+          "#{path}: the archive table keeps the labeled #{header} column"
       end
 
       cells = html.scan(%r{<td data-label="([^"]+)">}).flatten
@@ -141,19 +147,19 @@ class Events2026Test < Minitest::Test
     ctx = make_context(current_path: "wydarzenia/2026.html", root: site_root)
 
     data = Site::View::Context::EVENTS_2026
-    assert_equal 4, ctx.events_2026_upcoming(data).size
-    assert_equal 8, ctx.events_2026_archive(data).size
-    assert_equal data.first(8).map { |e| e[:event] },
+    assert_equal 12, data.size, "program must keep all 12 events"
+
+    # Closed season: every entry is past, so upcoming is empty and the
+    # archive holds the whole program; no entry carries nearest.
+    assert_empty ctx.events_2026_upcoming(data), "closed season has no upcoming"
+    assert_equal 12, ctx.events_2026_archive(data).size
+    assert_equal data.map { |e| e[:event] },
                  ctx.events_2026_archive(data).map { |e| e[:event] }
+    assert data.none? { |e| e[:nearest] }, "closed season sets no nearest flag"
 
-    # Seam: a non-past nearest entry stays first in upcoming even when it
-    # directly follows the past block.
-    upcoming = ctx.events_2026_upcoming(data)
-    assert upcoming.first[:nearest], "the seam row leads the upcoming section"
-    assert_equal "BAA and Aikikai Aikido Academy Seminar", upcoming.first[:event]
-
-    # End of season: everything past means an empty upcoming list, which is
-    # what drives the honest empty-state branch in the templates.
+    # End of season shape, kept as an explicit synthetic boundary: a
+    # fully-past list drives the honest empty-state branch in the
+    # templates (production data now has exactly this shape).
     all_past = data.map { |e| e.merge(past: true, nearest: false) }
     assert_empty ctx.events_2026_upcoming(all_past)
     assert_equal 12, ctx.events_2026_archive(all_past).size

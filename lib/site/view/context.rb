@@ -276,8 +276,9 @@ module Site
       # the build never consults a clock (no Time.now/Date.today), so
       # output is deterministic. Order in the array is chronological;
       # templates render upcoming (past: false) before the archive.
-      # The seam row (Makoto Ito, 25-27.09, nearest: true) is the
-      # highlighted "next" event; exactly one entry may carry nearest.
+      # The 2026 season is closed: every entry is past: true and no
+      # entry carries nearest. Exactly one entry may carry nearest
+      # while a season is still running.
       EVENTS_2026 = [
         { date: "28.02 - 1.03", event: "BAA Kangeiko", location: "Bulgaria", instructor: "Germanov Shihan", past: true, nearest: false },
         { date: "3-5.04", event: "Seminar in Basel", location: "Basel, Switzerland", instructor: "Quaranta Shihan & Germanov Shihan", past: true, nearest: false },
@@ -287,10 +288,10 @@ module Site
         { date: "16.05", event: "BAA Seminar in Kostinbrod", location: "Kostinbrod, Bulgaria", instructor: "Germanov Shihan", past: true, nearest: false },
         { date: "31.05 - 06.06", event: "BAA Summer Camp", location: "Ammouliani, Greece", instructor: "Quaranta Shihan & Germanov Shihan", past: true, nearest: false },
         { date: "20-26.07", event: "BAA Kenshusey / Sesshin Program", location: "Bulgaria", instructor: "Germanov Shihan", past: true, nearest: false },
-        { date: "25-27.09", event: "BAA and Aikikai Aikido Academy Seminar", location: "Bulgaria", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: false, nearest: true },
-        { date: "02-04.10", event: "BAA / Tendokan International Seminar", location: "Zenshinkan Dojo, Worcester, MA, USA", instructor: "Germanov Shihan", past: false, nearest: false },
-        { date: "29-31.10", event: "BAA / Tendokan International Seminar", location: "Dizaj Martial Arts, Doha, Qatar", instructor: "Germanov Shihan", past: false, nearest: false },
-        { date: "09.12", event: "BAA Seminar in Elin Pelin", location: "Elin Pelin, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false }
+        { date: "25-27.09", event: "BAA and Aikikai Aikido Academy Seminar", location: "Bulgaria", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: true, nearest: false },
+        { date: "02-04.10", event: "BAA / Tendokan International Seminar", location: "Zenshinkan Dojo, Worcester, MA, USA", instructor: "Germanov Shihan", past: true, nearest: false },
+        { date: "29-31.10", event: "BAA / Tendokan International Seminar", location: "Dizaj Martial Arts, Doha, Qatar", instructor: "Germanov Shihan", past: true, nearest: false },
+        { date: "09.12", event: "BAA Seminar in Elin Pelin", location: "Elin Pelin, Bulgaria", instructor: "Germanov Shihan", past: true, nearest: false }
       ].freeze
 
       # Static partition of the program. The optional argument exists so

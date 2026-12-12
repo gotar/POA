@@ -314,12 +314,12 @@ module Site
       # the season start, so the archive list is empty until an entry is
       # flipped to past: true.
       EVENTS_2027 = [
-        { date: "27-28.02", event: "BAA Kangeiko", location: "Bulgaria", instructor: "Shihankai, BAA", past: false, nearest: true },
+        { date: "27-28.02", event: "BAA Kangeiko", location: "Sofia, Bulgaria", instructor: "Shihankai, BAA", past: false, nearest: true },
         { date: "20.03", event: "BAA Seminar in Pleven", location: "Pleven, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "08.05", event: "BAA Seminar in Pazardzhik", location: "Pazardzhik, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "15.05", event: "BAA Seminar in Kostinbrod", location: "Kostinbrod, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "06-11.06", event: "BAA Summer Camp", location: "Ammouliani, Greece", instructor: "Germanov Shihan", past: false, nearest: false },
-        { date: "19-25.07", event: "BAA Kenshusey / Sesshin Program", location: "Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
+        { date: "19-25.07", event: "BAA Kenshusey / Sesshin Program", location: "Sofia, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "24-26.09", event: "BAA International Seminar", location: "Zenshinkan Dojo, Millbury, MA, USA", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "22-23.10", event: "BAA Seminar in Varna", location: "Varna, Bulgaria", instructor: "Germanov Shihan", past: false, nearest: false },
         { date: "04-07.11", event: "BAA Seminar", location: "Sofia, Bulgaria", instructor: "Makoto Ito Shihan - 7 dan, Hombu Shihan", past: false, nearest: false },

@@ -190,4 +190,18 @@ class Events2027Test < Minitest::Test
         "#{template}: the closing season must point to the new program"
     end
   end
+
+  def test_navigation_links_the_2027_page_in_both_languages
+    {
+      "templates/layouts/_nav.html.erb" => "/wydarzenia/2027.html",
+      "templates/layouts/_nav_en.html.erb" => "/en/events/2027.html"
+    }.each do |template, href|
+      raw = File.read(site_root.join(template))
+      assert_includes raw, %(href="#{href}"),
+        "#{template}: the program must be reachable from the main navigation"
+      assert_operator raw.index(%(href="#{href}")), :<,
+        raw.index(href.sub("2027", "2026")),
+        "#{template}: the current season leads the previous one"
+    end
+  end
 end

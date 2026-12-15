@@ -1,6 +1,6 @@
 # AIKIX i przyklejenie (くっついてゴローン) — notatka źródłowa
 
-Karta: `t_dc63bf7a`. Punkt wyjścia: film 尾関直人 (Ozeki Naoto) udostępniony przez właściciela + jego obserwacja o seminariach z Makoto Ito Shihan.
+Karta: `t_dc63bf7a` (publikacja cofnięta z prod — karta `t_8f146968`; draft na gałęzi `draft/blog-aikix-przyklejenie`, commit `42ad5f5f`). Punkt wyjścia: film 尾関直人 (Ozeki Naoto) udostępniony przez właściciela + jego obserwacja o seminariach z Makoto Ito Shihan.
 
 ## Źródła i cytaty
 

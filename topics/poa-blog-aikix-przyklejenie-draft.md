@@ -1,6 +1,6 @@
 # AIKIX (くっついてゴローン) — kontakt, którego nie trzeba chwytać
 
-> **Draft PL opublikowany jako wpis bloga (karta t_dc63bf7a, 15 grudnia 2026).** Wersja kanoniczna żyje w `templates/blog/aikix_przyklejenie.html.erb`; ten plik jest kopią redakcyjną. Notatka źródłowa: [poa-blog-aikix-przyklejenie-research.md](poa-blog-aikix-przyklejenie-research.md).
+> **DRAFT — NIEOPUBLIKOWANY (decyzja właściciela, karta t_8f146968).** Wpis był chwilowo opublikowany (PR #109, merge `53b01b9b`) i został cofnięty z produkcji. Szablony i rejestracje usunięte z `master`; wersja gotowa do publikacji żyje na gałęzi `draft/blog-aikix-przyklejenie` (commit `42ad5f5f`). Aby opublikować: przywróć pliki z tej gałęzi i przejdź standardowy workflow. Notatka źródłowa: [poa-blog-aikix-przyklejenie-research.md](poa-blog-aikix-przyklejenie-research.md).
 
 **Czy da się poprowadzić partnera ruchem, w którym nie ma chwytu — tylko skóra, która się przykleja i chce się potoczyć?**
 

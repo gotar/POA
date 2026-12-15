@@ -712,6 +712,17 @@
       "dateModified": "2026-11-10"
     }
   },
+  "blog/przyklejenie-w-aikido.html": {
+    "title": "Dlaczego czuję się „przyklejony” do partnera? Oś i centrum w aikido | Blog",
+    "description": "Jak uke odczuwa pracę osią i centrum? Obserwacje z seminariów Makoto Ito, badania nad dotykiem i trzy próby na macie.",
+    "keywords": "aikido, przyklejenie, Makoto Ito, uke, oś, centrum, wybranie luzu, kuzushi, chi sao, tuishou",
+    "schema": {
+      "headline": "Dlaczego czuję się „przyklejony” do partnera?",
+      "inLanguage": "pl-PL",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
+    }
+  },
   "blog/tegatana-co-zostaje-bez-miecza.html": {
     "title": "Tegatana (手刀) — co zostaje, kiedy odkładamy miecz? | Blog",
     "description": "Czym jest tegatana w aikido i co łączy ją z mieczem oraz tessenem? Wykład Sensei, źródła i nagranie O-Senseia z komentarzem.",
@@ -1326,6 +1337,17 @@
       "inLanguage": "en-US",
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10"
+    }
+  },
+  "en/blog/feeling-glued-to-your-partner-in-aikido.html": {
+    "title": "Why do I feel ‘glued’ to my partner? Axis and centre in aikido | Blog",
+    "description": "How does uke feel a partner’s shift of weight? Lessons from Makoto Ito’s seminars, research on touch and three ways to explore contact on the mat.",
+    "keywords": "aikido, connection, Makoto Ito, uke, axis, centre, taking up slack, kuzushi, chi sao, tuishou",
+    "schema": {
+      "headline": "Why do I feel ‘glued’ to my partner?",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
     }
   },
   "en/blog/tegatana-what-remains-without-the-sword.html": {

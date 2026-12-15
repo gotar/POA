@@ -153,7 +153,6 @@ module Site
       BLOG_BEGINNER_CATEGORY = :first_training
 
       BLOG_POSTS_PL = [
-        { date: "15 grudnia 2026", title: "AIKIX (くっついてゴローン) — kontakt, którego nie trzeba chwytać", url: "/blog/aikix-przyklejenie-i-toczenie.html", category: :technique, summary: "Wykład Sensei o przyklejeniu i toczeniu (くっついてゴローン): co autor AIKIX mówi o skórze, która się klei, czego nie wiemy o mechanizmie i gdzie to samo widać na seminariach z Makoto Ito Shihan." },
         { date: "1 grudnia 2026", title: "Tegatana (手刀) — co zostaje, kiedy odkładamy miecz?", url: "/blog/tegatana-co-zostaje-bez-miecza.html", category: :technique, summary: "Wykład Sensei o dłoni jak miecz: co ruch pustej ręki ma wspólnego z mieczem i czego pomaga nam się dopatrzyć wachlarz w nagraniu O-Senseia." },
         { date: "10 listopada 2026", title: "Ma-ai (間合い) — dystans, który decyduje", url: "/blog/ma-ai-dystans-ktory-decyduje.html", category: :technique, summary: "Wykład Sensei o dystansie w ruchu: od ustawienia przed atakiem do zakończenia ikkyo. O kącie, rytmie, awase i ćwiczeniu, które pomaga zobaczyć własne błędy." },
         { date: "31 października 2026", title: "Kokyu (呼吸) — najpierw wydech", url: "/blog/kokyu-najpierw-wydech.html", category: :technique, summary: "Kokyu to nie technika oddychania, tylko porządek: wydech opuszcza ciężar, hara prowadzi ruch, pauza rodzi decyzję. O oddechu na macie, w zen i w zwykłym dniu." },
@@ -213,7 +212,6 @@ module Site
       ].freeze
 
       BLOG_POSTS_EN = [
-        { date: "December 15, 2026", title: "AIKIX (くっついてゴローン) — contact you do not have to grab", url: "/en/blog/aikix-sticking-and-rolling.html", category: :technique, summary: "A lesson from Sensei on sticking and rolling (くっついてゴローン): what the creator of AIKIX says about skin that sticks, what we do not know about the mechanism, and where the same thing appears at seminars with Makoto Ito Shihan." },
         { date: "December 1, 2026", title: "Tegatana (手刀) — what remains when we put down the sword?", url: "/en/blog/tegatana-what-remains-without-the-sword.html", category: :technique, summary: "A lesson from Sensei on the sword hand: what empty-hand movement shares with sword work and what the fan helps us notice in footage of O-Sensei." },
         { date: "November 10, 2026", title: "Ma-ai (間合い) — the distance that decides", url: "/en/blog/ma-ai-the-distance-that-decides.html", category: :technique, summary: "A lesson from Sensei on distance throughout a movement, from the starting position to the finish of ikkyo. On angle, rhythm, awase and an exercise for recognising errors." },
         { date: "October 31, 2026", title: "Kokyu (呼吸) — exhale first", url: "/en/blog/kokyu-exhale-first.html", category: :technique, summary: "Kokyu is not a breathing technique but an order: the exhale drops the weight, the hara leads the movement, the pause bears the decision. On breath on the mat, in Zen, and on an ordinary day." },
@@ -885,7 +883,6 @@ module Site
         "blog/kokyu-najpierw-wydech.html" => "en/blog/kokyu-exhale-first.html",
         "blog/ma-ai-dystans-ktory-decyduje.html" => "en/blog/ma-ai-the-distance-that-decides.html",
         "blog/tegatana-co-zostaje-bez-miecza.html" => "en/blog/tegatana-what-remains-without-the-sword.html",
-        "blog/aikix-przyklejenie-i-toczenie.html" => "en/blog/aikix-sticking-and-rolling.html",
         "blog/yutori-zostaw-miejsce-na-korekte.html" => "en/blog/yutori-room-to-adjust.html",
         "blog/kakugo-wejsc-w-calosci-albo-wcale.html" => "en/blog/kakugo-enter-whole-or-not-at-all.html",
         "blog/heijoshin-zwykly-umysl-w-dniu-proby.html" => "en/blog/heijoshin-an-ordinary-mind-under-pressure.html",
@@ -978,7 +975,6 @@ module Site
         "en/blog/kokyu-exhale-first.html" => "blog/kokyu-najpierw-wydech.html",
         "en/blog/ma-ai-the-distance-that-decides.html" => "blog/ma-ai-dystans-ktory-decyduje.html",
         "en/blog/tegatana-what-remains-without-the-sword.html" => "blog/tegatana-co-zostaje-bez-miecza.html",
-        "en/blog/aikix-sticking-and-rolling.html" => "blog/aikix-przyklejenie-i-toczenie.html",
         "en/blog/yutori-room-to-adjust.html" => "blog/yutori-zostaw-miejsce-na-korekte.html",
         "en/blog/kakugo-enter-whole-or-not-at-all.html" => "blog/kakugo-wejsc-w-calosci-albo-wcale.html",
         "en/blog/heijoshin-an-ordinary-mind-under-pressure.html" => "blog/heijoshin-zwykly-umysl-w-dniu-proby.html",

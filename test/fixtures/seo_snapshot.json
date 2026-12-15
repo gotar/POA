@@ -723,6 +723,17 @@
       "dateModified": "2026-12-01"
     }
   },
+  "blog/aikix-przyklejenie-i-toczenie.html": {
+    "title": "AIKIX (くっついてゴローン) — kontakt, którego nie trzeba chwytać | Blog",
+    "description": "AIKIX i przyklejenie (くっついてゴローン): o ćwiczeniu kontaktu bez chwytu, o tym, czego o mechanizmie nie wiemy, i o tym samym na seminariach z Makoto Ito Shihan.",
+    "keywords": "AIKIX, アイキクス, くっついてゴローン, 合気道エクササイズ, przyklejenie, toczenie, kontakt w aikido, 尾関直人, Makoto Ito Shihan",
+    "schema": {
+      "headline": "AIKIX (くっついてゴローン) — kontakt, którego nie trzeba chwytać",
+      "inLanguage": "pl-PL",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
+    }
+  },
   "blog/genkikai-cialo-ktore-wraca-na-miejsce.html": {
     "title": "Genkikai — ciało, które wraca na miejsce | Blog",
     "description": "Genkikai w systemie Masatomiego Ikedy: trzecia praktyka Sanshinkai, która daje ciału metodę powrotu po intensywnym treningu aikido i Hojo.",
@@ -1337,6 +1348,17 @@
       "inLanguage": "en-US",
       "datePublished": "2026-12-01",
       "dateModified": "2026-12-01"
+    }
+  },
+  "en/blog/aikix-sticking-and-rolling.html": {
+    "title": "AIKIX (くっついてゴローン) — contact you do not have to grab | Blog",
+    "description": "AIKIX and sticking (くっついてゴローン): an exercise in contact without a grip, what we do not know about the mechanism, and the same thing at Makoto Ito Shihan seminars.",
+    "keywords": "AIKIX, アイキクス, くっついてゴローン, aikido exercise, sticking, rolling, aikido contact, Ozeki Naoto, Makoto Ito Shihan",
+    "schema": {
+      "headline": "AIKIX (くっついてゴローン) — contact you do not have to grab",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15"
     }
   },
   "en/blog/genkikai-the-body-that-returns-to-order.html": {
